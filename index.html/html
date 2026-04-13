@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>My first project</title>
+        <link rel="stylesheet" href="style.css">
+        </head>
+        <body>
+        <h1>welcome to my portfolio</h1>
+        <p> Hello this is my first project!</p>
+
+        <nav>>
+            <a href="about.html">About</a>
+            <a href="contact.html">Contact</a>
+        </nav>
+
+        <script src="script.js"></script>
+    </body>
+</html>
+
+
